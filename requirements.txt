@@ -1,0 +1,6 @@
+python-telegram-bot
+openai
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary

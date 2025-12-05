@@ -1,0 +1,3 @@
+API_KEY='YOUR_TELEGRAM_API_KEY'
+OPENAI_KEY='YOUR_OPENAI_KEY'
+DB_URL='postgres://user:pass@host/db'
